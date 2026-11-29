@@ -1,0 +1,259 @@
+html, body {
+  overscroll-behavior: none;
+}
+
+body {
+  background-color: #333333;
+  background-image: linear-gradient(#333333, #777777);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  font-family: Arial, Helvetica, sans-serif;
+  display: block;
+  text-align: left;
+  margin: 0px;
+}
+
+.main {
+  display: block;
+  max-width: 1152px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin: 40px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+h1 {
+  text-align: center;
+  font-weight: bold;
+  font-style: italic;
+  border: 3px outset #77bbff;
+  background-color: #ffffff;
+  color: #77bbff;
+  margin-bottom: 0px;
+  text-shadow: 3px 3px black;
+  letter-spacing: 1px;
+  font-size: 50px;
+  padding: 6px;
+}
+
+h2 {
+  font-weight: bold;
+  font-style: italic;
+  color: #ffffff;
+  border: 3px outset #77bbff;
+  background-color: #77bbff;
+  margin-bottom: 0px;
+  font-size: 36px;
+  padding: 2px;
+}
+
+.special {
+  color: #000000;
+  font-style: normal;
+  font-size: 20px;
+  border: 3px outset #eeffff;
+  background-color: #eeffff;
+  margin-top: 6px;
+  padding-left: 40px;
+  padding-right: 40px;
+  text-align: justify;
+}
+
+.navbar {
+  list-style-type: none;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 8px;
+  font-size: 22px;
+  padding: 4px;
+}
+
+a {
+  text-decoration: none;
+  color: #003377;
+}
+
+.navbar > li {
+  display: inline-block;
+  border: 2px solid #ffffff;
+  border-radius: 8px;
+  height: 26px;
+  color: #ffffff;
+  padding: 2px 4px;
+}
+
+.navbar > li {
+  margin-left: 20px;
+  margin-right: 20px;
+}
+
+.navbar a {
+  color: #ffffff;
+}
+
+.nav {
+  background-color: #3377bb;
+  margin: 2px;
+}
+
+#button a {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+.hidden {
+  display: none;
+}
+
+/* POTATO POWER */
+
+@media screen and (max-width: 1023px) {
+  h1 {
+    font-size: 32px;
+  }
+  
+  h2 {
+    font-size: 24px;
+  }
+
+  .navbar > li, #button {
+    height: 18px;
+  }
+
+  .navbar > li {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+}
+
+/* high-as-a-kite contrast */
+
+@media (forced-colors: active) {
+  html {
+    border-right: none;
+  }
+
+  html, * {
+    scrollbar-color: auto;
+  }
+  
+  body {
+    background-image: none;
+    background-color: canvas;
+  }
+
+  .main {
+    scrollbar-color: auto;
+  }
+
+  h1 {
+    border-color: highlighttext;
+    background-color: highlight;
+    color: highlighttext;
+    text-shadow: none;
+  }
+
+  h2 {
+    color: canvastext;
+    border-color: canvastext;
+    background-color: canvas;
+  }
+
+  img {
+    border-color: canvastext;
+    background: none;
+    color: canvastext;
+  }
+
+  .special {
+    color: canvastext;
+    border-color: canvastext;
+    background-color: canvas;
+  }
+
+  a {
+    text-decoration: underline;
+    color: linktext;
+  }
+
+  #samepage {
+    color: linktext;
+  }
+
+  .navbar > li {
+    border-color: buttonborder;
+    color: buttontext;
+  }
+
+  .navbar a {
+    color: buttontext;
+  }
+
+  .nav {
+    background-color: buttonface;
+  }
+
+  .samepage {
+    background-color: canvas;
+    color: visitedtext;
+  }
+
+  .samepage a, samepage > a {
+    color: visitedtext;
+  }
+
+  .urgent {
+    background-color: buttonface;
+  }
+
+  #button a {
+    color: buttonface;
+  }
+
+  header, header.critical, header.warning, header.good, header.death {
+    background-color: highlight;
+    border-bottom-color: highlighttext;
+  }
+
+  header p, header ol, header ul, header li {
+    color: highlighttext;
+  }
+
+  header a, header > a {
+    color: highlighttext;
+  }
+
+  footer {
+    border-top-color: canvastext;
+    background-color: canvas;
+  }
+
+  footer h1 {
+    background: none;
+    border: none;
+    color: canvastext;
+  }
+
+  footer h2 {
+    border: none;
+    background: none;
+    text-shadow: none;
+  }
+
+  footer p, footer ol, footer ul, footer li {
+    color: canvastext;
+    text-shadow: none;
+  }
+
+  footer a {
+    color: linktext;
+    text-shadow: none;
+  }
+
+  .handystory {
+    background-color: accentcolor;
+    border-color: accentcolor;
+  }
+}
