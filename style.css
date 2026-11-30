@@ -3,7 +3,7 @@ html {
 }
 
 html, * {
-  scrollbar-color: #ffcc88 #ff8800;
+  scrollbar-color: #000033 #77bbff;
 }
 
 html, body {
@@ -11,8 +11,8 @@ html, body {
 }
 
 body {
-  background-color: #ffdd88;
-  background-image: linear-gradient(#ffcc88, #ffee88);
+  background-color: #000033;
+  background-image: linear-gradient(#000033, #007777);
   background-attachment: fixed;
   background-repeat: no-repeat;
   font-family: Arial, Helvetica, sans-serif;
@@ -29,16 +29,16 @@ body {
   margin: 40px;
   margin-left: auto;
   margin-right: auto;
-  scrollbar-color: #ffcc88 #ff8800;
+  scrollbar-color: #000033 #77bbff;
 }
 
 h1 {
   text-align: center;
   font-weight: bold;
   font-style: italic;
-  border: 3px outset #ff8800;
-  background-color: #ffeeaa;
-  color: #ff8800;
+  border: 3px outset #77bbff;
+  background-color: #eeffff;
+  color: #77bbff;
   margin-bottom: 0px;
   text-shadow: 3px 3px black;
   letter-spacing: 1px;
@@ -50,8 +50,8 @@ h2 {
   font-weight: bold;
   font-style: italic;
   color: white;
-  border: 3px outset #ff8800;
-  background-color: #ff8800;
+  border: 3px outset #77bbff;
+  background-color: #77bbff;
   margin-bottom: 0px;
   font-size: 36px;
   padding: 2px;
@@ -102,7 +102,7 @@ img {
   margin-top: 20px;
   margin-bottom: 20px;
   float: left;
-  background-color: #ff8800;
+  background-color: #77bbff;
   color: #ffffff;
 }
 
@@ -118,8 +118,8 @@ table {
   color: #000000;
   font-style: normal;
   font-size: 20px;
-  border: 3px outset #ffeeaa;
-  background-color: #ffeeaa;
+  border: 3px outset #ffffff;
+  background-color: #eeffff;
   margin-top: 6px;
   padding-left: 40px;
   padding-right: 40px;
@@ -181,7 +181,7 @@ a > img, a img {
 }
 
 .nav {
-  background-color: #0000ff;
+  background-color: #3377bb;
   margin: 2px;
 }
 
@@ -203,7 +203,7 @@ a > img, a img {
 header {
   margin-top: 0px;
   width: 100%;
-  background-color: #ff8800;
+  background-color: #77bbff;
   border-bottom: 2px solid #ffffff;
 }
 
@@ -253,7 +253,7 @@ footer {
   right: 0;
   margin-top: 60px;
   border-top: 4px double #ffffff;
-  background-color: #ff8800;
+  background-color: #77bbff;
 }
 
 footer td {
@@ -314,6 +314,7 @@ footer li {
 footer a {
   color: #ffffff;
   text-shadow: 1px 1px #0000ff;
+  text-decoration: underline;
 }
 
 footer th > p {
@@ -405,7 +406,7 @@ iframe {
     margin-top: 60px;
     border-top: 4px double #ffffff;
     border-bottom: 4px double #ffffff;
-    background-color: #ff8800;
+    background-color: #77bbff;
   }
 
   footer td {
