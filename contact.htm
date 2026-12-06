@@ -32,15 +32,34 @@
     <h2>Contact Us</h2>
     <div class="special">
     <p>Please fill out <b>all</b> fields of the form below. Do not include any personal information.</p>
-      <form action="https://formsubmit.co/timpani686@hotmail.com" method="POST">
+      <form action="https://formsubmit.co/alphabet_pentiumpro@hotmail.com" method="POST">
         <label for="username"><b>Username</b></label><br>
         <input type="text" id="username" name="username" size="60" placeholder="Enter your username for any Allies-related site here. (e.g. alphabet80686)" required><br><br>
         <label for="sitename"><b>Site name</b></label><br>
         <input type="text" id="sitename" name="Website" size="60" placeholder="What is the site you provided your information for? (e.g. Scratch)" required><br><br>
         <label for="email"><b>E-mail</b></label><br>
-        <input type="email" name="email" size="60" placeholder="Enter your e-mail address here. (e.g. timpani686@hotmail.com)" required><br><br>
+        <input type="email" name="email" size="60" placeholder="Enter your e-mail address here. (e.g. alphabet_pentiumpro@hotmail.com)" required><br><br>
         <label for="message"><b>Message</b></label><br>
         <textarea name="message" placeholder="Enter your message here: what do you want to say?" required></textarea><br><br>
+        <form action="/submit" method="POST">
+        <fieldset>
+          <legend>What are you contacting us about?</legend>
+            <input type="radio" id="suggestion" name="reason" value="suggestion" required>
+            <label for="suggestion">Suggestion</label><br>
+            <input type="radio" id="question" name="reason" value="question" required>
+            <label for="question">Phone</label><br>
+            <input type="radio" id="complaint" name="reason" value="complaint" required>
+            <label for="contact-text">Complaint</label><br>
+            <input type="radio" id="other" name="reason" value="other" required>
+            <label for="other">Other (please specify under <b>Message</b>)</label>
+        </fieldset>
+        <fieldset>
+          <legend>Are you a member of the Allies?</legend>
+            <input type="radio" id="yes" name="member" value="yes" required>
+            <label for="suggestion">Yes</label><br>
+            <input type="radio" id="no" name="reason" value="no" required>
+            <label for="no">No</label><br>
+        </fieldset>
         <input type="submit" id="submit" value="Submit"><br><br>
       </form>
     </div>
