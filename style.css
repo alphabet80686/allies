@@ -379,6 +379,20 @@ input[type="submit"] {
   border-radius: 8px;
 }
 
+input[type="radio"], input[type="checkbox"] {
+  margin-bottom: 8px;
+}
+
+fieldset {
+  border: none;
+  padding-left: 0px;
+  margin: 0px;
+}
+
+legend {
+  font-weight: bold;
+}
+
 /* POTATO POWER */
 
 @media screen and (max-width: 1023px) {
