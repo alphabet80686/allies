@@ -381,12 +381,14 @@ input[type="submit"] {
 
 input[type="radio"], input[type="checkbox"] {
   margin-bottom: 8px;
+  accent-color: #3377bb;
 }
 
 fieldset {
   border: none;
   padding-left: 0px;
   margin: 0px;
+  margin-bottom: 8px;
 }
 
 legend {
