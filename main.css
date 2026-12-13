@@ -11,7 +11,7 @@ html, body {
 }
 
 body {
-  background-color: #000033;
+  background-color: #337777;
   background-image: url(normal.png);
   background-attachment: fixed;
   background-size: 100% 100%;
@@ -259,7 +259,6 @@ footer td {
 
 tbody.main {
   display: block;
-  background: none;
   max-width: 1152px;
   padding-left: 16px;
   padding-right: 16px;
@@ -270,6 +269,7 @@ tbody.main {
   margin-left: auto;
   margin-right: auto;
   border: none;
+  background-color: #bbffff;
   background-image: url(light.png);
   background-attachment: fixed;
   background-size: 100% 100%;
