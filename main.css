@@ -405,12 +405,15 @@ legend {
 .document {
   color: #000000;
   background-color: #ffffff;
-  background-image: url(light.png);
   border: 1px solid #000000;
   max-height: 600px;
   padding: 20px;
   overflow: auto;
   scrollbar-color: auto;
+  background-image: url(light.png);
+  background-attachment: fixed;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
 }
 
 .document a {
